@@ -7,8 +7,8 @@ msgstr ""
 "Project-Id-Version: game.libretro.quicknes\n"
 "Report-Msgid-Bugs-To: translations@kodi.tv\n"
 "POT-Creation-Date: 2018-03-17 10:07i\n"
-"PO-Revision-Date: 2026-12-07 04:04+0000\n"
-"Last-Translator: Automatic translation add-on <noreply-addon-autotranslate@weblate.org>\n"
+"PO-Revision-Date: 2026-12-07 11:07+0000\n"
+"Last-Translator: Massimo Pissarello <mapi68@gmail.com>\n"
 "Language-Team: Italian <https://kodi.weblate.cloud/projects/kodi-add-ons-game/game-libretro-quicknes/it_it/>\n"
 "Language: it_it\n"
 "MIME-Version: 1.0\n"
@@ -47,11 +47,11 @@ msgstr "Nessun limite di sprite"
 
 msgctxt "#30006"
 msgid "Audio Mode"
-msgstr "Modalità Audio"
+msgstr "Modalità audio"
 
 msgctxt "#30007"
 msgid "Audio Equalizer Preset"
-msgstr "Preimpostazione Equalizzatore Audio"
+msgstr "Preimpostazione equalizzatore audio"
 
 msgctxt "#30008"
 msgid "Turbo Enable"
@@ -95,7 +95,7 @@ msgstr "Reale di AspiringSquire"
 
 msgctxt "#30018"
 msgid "Nintendo Virtual Console"
-msgstr "Console Virtuale Nintendo"
+msgstr "Console virtuale Nintendo"
 
 msgctxt "#30019"
 msgid "Nintendo RGB PPU"
@@ -139,11 +139,11 @@ msgstr "Stile PVM D93 di FBX"
 
 msgctxt "#30029"
 msgid "FBX's NTSC Hardware"
-msgstr "Hardware NTSC Di FBX"
+msgstr "Hardware NTSC di FBX"
 
 msgctxt "#30030"
 msgid "FBX's NES-Classic (fixed)"
-msgstr "NES-Classic Di FBX (Fisso)"
+msgstr "NES-Classic di FBX (fisso)"
 
 msgctxt "#30031"
 msgid "RGBSource's NESCAP"
@@ -151,7 +151,7 @@ msgstr "NESCAP di RGBSource"
 
 msgctxt "#30032"
 msgid "nakedarthur's Wavebeam"
-msgstr "wavebeam di nakedarthur"
+msgstr "Wavebeam di nakedarthur"
 
 msgctxt "#30033"
 msgid "Removes the 8-sprite-per-scanline hardware limit. This reduces flickering but can cause visual glitches, as some games exploit the hardware limit to generate special effects."
@@ -247,7 +247,7 @@ msgstr "Specifica sia la larghezza sia la spaziatura (in fotogrammi) degli 'impu
 
 msgctxt "#30056"
 msgid "Enabling this will allow pressing / quickly alternating / holding both left and right (or up and down) directions at the same time. This may cause movement-based glitches."
-msgstr "Attivando questa opzione sarà possibile premere / alternare rapidamente / tenere premute contemporaneamente entrambe le direzioni sinistra e destra (o su e giù). Questo può causare glitch legati al movimento."
+msgstr "Abilitando questa opzione sarà possibile premere / alternare rapidamente / tenere premute contemporaneamente entrambe le direzioni sinistra e destra (o su e giù). Questo può causare glitch legati al movimento."
 
 #~ msgctxt "#30000"
 #~ msgid "Settings"
