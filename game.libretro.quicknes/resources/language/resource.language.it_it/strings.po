@@ -7,15 +7,15 @@ msgstr ""
 "Project-Id-Version: game.libretro.quicknes\n"
 "Report-Msgid-Bugs-To: translations@kodi.tv\n"
 "POT-Creation-Date: 2018-03-17 10:07i\n"
-"PO-Revision-Date: 2026-09-08 08:52+0000\n"
-"Last-Translator: Massimo Pissarello <mapi68@gmail.com>\n"
+"PO-Revision-Date: 2026-12-07 04:04+0000\n"
+"Last-Translator: Automatic translation add-on <noreply-addon-autotranslate@weblate.org>\n"
 "Language-Team: Italian <https://kodi.weblate.cloud/projects/kodi-add-ons-game/game-libretro-quicknes/it_it/>\n"
 "Language: it_it\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 2026.9\n"
+"X-Generator: Weblate 2026.12.1\n"
 
 msgctxt "Addon Summary"
 msgid "Nintendo - NES / Famicom (QuickNES)"
@@ -27,23 +27,23 @@ msgstr "Una versione modificata della libreria principale di QuickNES, originari
 
 msgctxt "#30001"
 msgid "Aspect Ratio"
-msgstr "Rapporto d'aspetto"
+msgstr "Proporzioni"
 
 msgctxt "#30002"
 msgid "Show Horizontal Overscan"
-msgstr "Mostra Overscan Orizzontale"
+msgstr "Mostra overscan orizzontale"
 
 msgctxt "#30003"
 msgid "Show Vertical Overscan"
-msgstr "Mostra Overscan Verticale"
+msgstr "Mostra overscan verticale"
 
 msgctxt "#30004"
 msgid "Color Palette"
-msgstr "Tavolozza di Colori"
+msgstr "Tavolozza colori"
 
 msgctxt "#30005"
 msgid "No Sprite Limit"
-msgstr "Nessun Limite Sprite"
+msgstr "Nessun limite di sprite"
 
 msgctxt "#30006"
 msgid "Audio Mode"
@@ -55,15 +55,15 @@ msgstr "Preimpostazione Equalizzatore Audio"
 
 msgctxt "#30008"
 msgid "Turbo Enable"
-msgstr "Attiva Turbo"
+msgstr "Abilita turbo"
 
 msgctxt "#30009"
 msgid "Turbo Pulse Width (in frames)"
-msgstr "Larghezza Pulse Turbo (in fotogrammi)"
+msgstr "Larghezza impulso turbo (in fotogrammi)"
 
 msgctxt "#30010"
 msgid "Allow Opposing Directions"
-msgstr "Permetti Direzioni Opposte"
+msgstr "Consenti direzioni opposte"
 
 msgctxt "#30011"
 msgid "Sound Samplerate (Hint)"
@@ -71,15 +71,15 @@ msgstr "Frequenza di campionamento audio (suggerimento)"
 
 msgctxt "#30012"
 msgid "This will only apply when RetroArch's aspect ratio is set to 'Core provided' in the Video settings."
-msgstr "Questo si applica solo quando le proporzioni di RetroArch's sono impostate su 'fornito dal Core' nelle impostazioni del video."
+msgstr "Si applica solo quando le proporzioni di RetroArch sono impostate su 'Fornito dal core' nelle impostazioni Video."
 
 msgctxt "#30013"
 msgid "Disable this to crop out (horizontally) the potentially random glitchy video output that would have been hidden by the bezel around the edge of a standard-definition television screen."
-msgstr "Disabilita questo per ritagliare (orizzontalmente) l'uscita video potenzialmente casuale glitchy che sarebbe stato nascosto dalla lunetta intorno al bordo di uno schermo televisivo standard-definizione."
+msgstr "Disabilita questa opzione per ritagliare (in orizzontale) l'uscita video potenzialmente instabile e piena di glitch che sarebbe stata nascosta dalla cornice intorno al bordo di uno schermo televisivo a definizione standard."
 
 msgctxt "#30014"
 msgid "Disable this to crop out (vertically) the potentially random glitchy video output that would have been hidden by the bezel around the edge of a standard-definition television screen."
-msgstr "Disabilita questo per ritagliare (verticalmente) l'uscita video potenzialmente casuale glitchy che sarebbe stato nascosto dalla lunetta intorno al bordo di uno schermo televisivo standard-definizione."
+msgstr "Disabilita questa opzione per ritagliare (in verticale) l'uscita video potenzialmente instabile e piena di glitch che sarebbe stata nascosta dalla cornice intorno al bordo di uno schermo televisivo a definizione standard."
 
 msgctxt "#30015"
 msgid "Specifies which color palette to use when decoding the NTSC video signal output by the NES."
@@ -91,7 +91,7 @@ msgstr "Predefinito"
 
 msgctxt "#30017"
 msgid "AspiringSquire's Real"
-msgstr "Reale AspiringSquire"
+msgstr "Reale di AspiringSquire"
 
 msgctxt "#30018"
 msgid "Nintendo Virtual Console"
@@ -99,43 +99,43 @@ msgstr "Console Virtuale Nintendo"
 
 msgctxt "#30019"
 msgid "Nintendo RGB PPU"
-msgstr ""
+msgstr "PPU RGB Nintendo"
 
 msgctxt "#30020"
 msgid "FBX's YUV-V3"
-msgstr "YUV-V3 Di FBX"
+msgstr "YUV-V3 di FBX"
 
 msgctxt "#30021"
 msgid "FBX's Unsaturated-Final"
-msgstr "Finale Insaturo Di FBX"
+msgstr "Finale insaturo di FBX"
 
 msgctxt "#30022"
 msgid "Sony CXA2025AS US"
-msgstr ""
+msgstr "Sony CXA2025AS US"
 
 msgctxt "#30023"
 msgid "PAL"
-msgstr ""
+msgstr "PAL"
 
 msgctxt "#30024"
 msgid "BMF's Final 2"
-msgstr "Finale 2 Del BMF"
+msgstr "Finale 2 di BMF"
 
 msgctxt "#30025"
 msgid "BMF's Final 3"
-msgstr "Finale 3 Del BMF"
+msgstr "Finale 3 di BMF"
 
 msgctxt "#30026"
 msgid "FBX's Smooth"
-msgstr "Liscio Di FBX"
+msgstr "Liscio di FBX"
 
 msgctxt "#30027"
 msgid "FBX's Composite Direct"
-msgstr "Composito Diretto Di FBX"
+msgstr "Composito diretto di FBX"
 
 msgctxt "#30028"
 msgid "FBX's PVM Style D93"
-msgstr "Stile Pvm D93 Di FBX"
+msgstr "Stile PVM D93 di FBX"
 
 msgctxt "#30029"
 msgid "FBX's NTSC Hardware"
@@ -155,39 +155,39 @@ msgstr "wavebeam di nakedarthur"
 
 msgctxt "#30033"
 msgid "Removes the 8-sprite-per-scanline hardware limit. This reduces flickering but can cause visual glitches, as some games exploit the hardware limit to generate special effects."
-msgstr "Rimuove il limite hardware 8-sprite-per-scanline. Questo riduce lo sfarfallio ma può causare problemi visivi, poiché alcuni giochi sfruttano il limite hardware per generare effetti speciali."
+msgstr "Rimuove il limite hardware di 8 sprite per scanline. Questo riduce lo sfarfallio ma può causare problemi visivi, poiché alcuni giochi sfruttano il limite hardware per generare effetti speciali."
 
 msgctxt "#30034"
 msgid "The NES has no sample-based audio hardware; sound is synthesized in realtime, so there is no fixed output samplerate. Select the rate the core renders audio at. Higher rates reduce aliasing in expansion-chip audio (VRC6, VRC7, Namco 163) and cut low-pass 'smearing' from frontend resampling, at a small performance cost. 'Auto' picks whichever supported rate is closest to the frontend's target output rate. Output rate does not affect savestates or netplay."
-msgstr ""
+msgstr "Il NES non ha hardware audio basato su campioni: il suono è sintetizzato in tempo reale, quindi non esiste una frequenza di campionamento di uscita fissa. Seleziona la frequenza a cui il core renderizza l'audio. Frequenze più alte riducono l'aliasing nell'audio dei chip di espansione (VRC6, VRC7, Namco 163) e la sfocatura passa-basso dovuta al ricampionamento del frontend, a un piccolo costo in prestazioni. 'Auto' sceglie la frequenza supportata più vicina alla frequenza di uscita di destinazione del frontend. La frequenza di uscita non influisce sugli stati di salvataggio né sul netplay."
 
 msgctxt "#30035"
 msgid "Auto"
-msgstr ""
+msgstr "Auto"
 
 msgctxt "#30036"
 msgid "32 kHz"
-msgstr ""
+msgstr "32 kHz"
 
 msgctxt "#30037"
 msgid "44.1 kHz"
-msgstr ""
+msgstr "44.1 kHz"
 
 msgctxt "#30038"
 msgid "48 kHz"
-msgstr ""
+msgstr "48 kHz"
 
 msgctxt "#30039"
 msgid "96 kHz"
-msgstr ""
+msgstr "96 kHz"
 
 msgctxt "#30040"
 msgid "Configure audio emulation. 'Non-Linear' simulates the non-linear channel mixing of the NES APU. 'Linear' uses a less accurate approximation, which reduces quality but increases performance on low-end hardware. 'Stereo Panning' adds depth to the NES mono output through the use of panning techniques and reverb effects."
-msgstr "Configura l'emulazione audio. 'Non Lineare' simula il mixaggio non lineare del canale dell'APU NES. 'Linear' utilizza un'approssimazione meno accurata, che riduce la qualità ma aumenta le prestazioni su hardware di fascia bassa. 'Stereo Panning' aggiunge profondità all'output di NES mono attraverso l'uso di tecniche di panning e effetti di riverbero."
+msgstr "Configura l'emulazione audio. 'Non lineare' simula il mixaggio non lineare dei canali dell'APU del NES. 'Lineare' usa un'approssimazione meno accurata, che riduce la qualità ma aumenta le prestazioni su hardware di fascia bassa. 'Panning stereo' aggiunge profondità all'uscita mono del NES tramite tecniche di panning ed effetti di riverbero."
 
 msgctxt "#30041"
 msgid "Non-Linear"
-msgstr "Non-Lineare"
+msgstr "Non lineare"
 
 msgctxt "#30042"
 msgid "Linear"
@@ -195,19 +195,19 @@ msgstr "Lineare"
 
 msgctxt "#30043"
 msgid "Stereo Panning"
-msgstr ""
+msgstr "Panning stereo"
 
 msgctxt "#30044"
 msgid "Adjust the balance between audio frequency components with a custom equalizer preset."
-msgstr "Regola l'equilibrio tra i componenti di frequenza audio con un preimpostazione equalizzatore personalizzato."
+msgstr "Regola l'equilibrio tra i componenti di frequenza audio con una preimpostazione personalizzata dell'equalizzatore."
 
 msgctxt "#30045"
 msgid "Famicom"
-msgstr ""
+msgstr "Famicom"
 
 msgctxt "#30046"
 msgid "TV"
-msgstr ""
+msgstr "TV"
 
 msgctxt "#30047"
 msgid "Flat"
@@ -243,11 +243,11 @@ msgstr "Giocatore 1 & 2"
 
 msgctxt "#30055"
 msgid "Specifies both the width and spacing (in frames) of input 'pulses' when the Turbo A and Turbo B buttons are held down. For example, the default setting of '3' corresponds to a (60/(3+3)) = 10 Hz turbo frequency (10 presses per second)."
-msgstr "Specifica sia la larghezza che la spaziatura (in fotogrammi) degli impulsi di ingresso quando i pulsanti Turbo A e Turbo B vengono mantenuti. Per esempio, l'impostazione predefinita di '3' corrisponde a una frequenza turbo (60/(3+3)) = 10 Hz (10 pressioni al secondo)."
+msgstr "Specifica sia la larghezza sia la spaziatura (in fotogrammi) degli 'impulsi' di input quando i pulsanti Turbo A e Turbo B vengono tenuti premuti. Per esempio, l'impostazione predefinita '3' corrisponde a una frequenza turbo di (60/(3+3)) = 10 Hz (10 pressioni al secondo)."
 
 msgctxt "#30056"
 msgid "Enabling this will allow pressing / quickly alternating / holding both left and right (or up and down) directions at the same time. This may cause movement-based glitches."
-msgstr "Abilitando questa opzione sarà possibile premere / alternare rapidamente / tenere contemporaneamente sia le direzioni sinistra che destra (o su e giù). Ciò può causare problemi di movimento."
+msgstr "Attivando questa opzione sarà possibile premere / alternare rapidamente / tenere premute contemporaneamente entrambe le direzioni sinistra e destra (o su e giù). Questo può causare glitch legati al movimento."
 
 #~ msgctxt "#30000"
 #~ msgid "Settings"
