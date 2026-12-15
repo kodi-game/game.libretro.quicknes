@@ -27,6 +27,7 @@
 			<screenshot>resources/screenshot-02.jpg</screenshot>
 			<screenshot>resources/screenshot-03.jpg</screenshot>
 		</assets>
+		<summary lang="ca_ES">Nintendo - NES / Famicom (QuickNES)</summary>
 		<summary lang="cs_CZ">Nintendo - NES / Famicom (QuickNES)</summary>
 		<summary lang="da_DK">Nintendo - NES / Famicom (QuickNES)</summary>
 		<summary lang="en_GB">Nintendo - NES / Famicom (QuickNES)</summary>
@@ -36,6 +37,7 @@
 		<summary lang="ru_RU">Nintendo — NES / Famicom (QuickNES)</summary>
 		<summary lang="sv_SE">Nintendo - NES / Famicom (QuickNES)</summary>
 		<summary lang="zh_CN">任天堂 - NES / Famicom (QuickNES)</summary>
+		<description lang="ca_ES">Una adaptació de la biblioteca del nucli QuickNES, creada originalment per Shay Green i molt modificada. QuickNES és un emulador més nou que sembla que té una bona compatibilitat.</description>
 		<description lang="cs_CZ">Port knihovny jádra QuickNES, původně od Shaye Greena, výrazně upravený. QuickNES je novější emulátor, který má zřejmě dobrou kompatibilitu.</description>
 		<description lang="da_DK">En port af QuickNES-kernebiblioteket, oprindeligt af Shay Green, stærkt modificeret. QuickNES er en nyere emulator, der ser ud til at have god kompatibilitet.</description>
 		<description lang="de_DE">Eine Portierung der QuickNES-Corebibliothek, ursprünglich von Shay Green, stark verändert. QuickNES ist ein neuerer Emulator, der eine gute Kompatibilität zu haben scheint.</description>
